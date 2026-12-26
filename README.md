@@ -1,79 +1,14 @@
-<div align="center">
-
 # Treasure Hunt App
 
-Treasure hunt game or activity app for clues, progress, and discovery.
+Firebase-backed treasure hunt web app with dedicated dashboards for players and event coordinators.
 
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+Players and event coordinators use separate dashboards. The React app integrates QR scanning and Firebase, and the repository includes Firestore rules and indexes.
 
-[Repository](https://github.com/theadhithyankr/treasure-hunt-app)
+## Run locally
 
-</div>
-
-## Overview
-
-Treasure Hunt App is a treasure hunt project in the TheAdhithyanKR/treasure-hunt-app repository. Firebase-backed treasure hunt web app with player and coordinator dashboards.
-
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The primary manifest is `package.json`, and the commands below are taken from its scripts.
-
-## Key Features
-
-- Clue-driven progression workflow
-- Game or activity structure around finding the next target
-- Frontend project layout for interactive play
-- Useful demo of stateful multi-step user journeys
-
-## Tech Stack
-
-- Vite
-- React
-- Tailwind CSS
-- Firebase
-
-## Project Structure
-
-```text
-.
-|-- .firebaserc
-|-- cors.json
-|-- CORS_FIX.md
-|-- firebase.json
-|-- firestore.indexes.json
-|-- firestore.rules
-|-- index.html
-|-- netlify.toml
-|-- package.json
-|-- package-lock.json
-|-- PERMISSION_FIX.md
-|-- postcss.config.js
-|-- public/_redirects
-|-- public/manifest.json
-|-- public/vite.svg
-|-- QUICK_FIXES.md
-|-- README.md
-|-- SETUP_INSTRUCTIONS.md
-|-- setup-firebase.js
-|-- src/App.tsx
-|-- src/counter.ts
-|-- src/index.css
-|-- src/main.ts
-|-- src/main.tsx
-```
-
-## Setup
-
-```bash
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-## What This Project Demonstrates
-
-- Ability to turn a focused product idea into a working codebase
-- Practical use of the repository's chosen framework and tooling
-- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
-- Project-specific implementation around treasure hunt
-
-## Links
-
-- Repository: [https://github.com/theadhithyankr/treasure-hunt-app](https://github.com/theadhithyankr/treasure-hunt-app)
+Use a development Firebase project when testing writes or changing the Firestore rules.
